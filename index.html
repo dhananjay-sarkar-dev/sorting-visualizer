@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Sorting Visualizer</h1>
+  <div class="controls">
+    <select id="algo">
+      <option value="bubble">Bubble Sort</option>
+      <option value="selection">Selection Sort</option>
+      <option value="insertion">Insertion Sort</option>
+      <option value="merge">Merge Sort</option>
+      <option value="quick">Quick Sort</option>
+    </select>
+    <label>Size <input type="range" id="size" min="8" max="60" value="16"></label>
+    <label>Speed <input type="range" id="speed" min="1" max="100" value="50"></label>
+    <button id="newBtn">New Array</button>
+    <button id="resetBtn">Reset</button>
+    <button id="startBtn">Start</button>
+    <button id="stopBtn" disabled>Stop</button>
+  </div>
+
+  <p id="how"></p>
+  <p id="complexity"></p>
+  <div id="info">Press Start to watch the algorithm work.</div>
+  <p id="stats"></p>
+
+  <div class="legend">
+    <span><i style="background:#ffd93b"></i>Comparing</span>
+    <span><i style="background:#ff4d4d"></i>Swap / Write</span>
+    <span><i style="background:#b44dff"></i>Pivot / Position</span>
+    <span><i style="background:#ff9f1c"></i>Min / Key / Boundary</span>
+    <span><i style="background:#2ecc71"></i>Sorted</span>
+  </div>
+
+  <div id="aux"></div>
+  <div id="bars"></div>
+  <script src="script.js"></script>
+</body>
+</html>
