@@ -2,7 +2,7 @@
 
 An interactive web app that shows step by step how sorting algorithms work.
 
-[Live Demo]:https://dhananjay-sarkar-dev.github.io/sorting-visualizer/
+**Live Demo:** https://dhananjay-sarkar-dev.github.io/sorting-visualizer/
 
 ## Features
 - 5 algorithms: Bubble, Selection, Insertion, Merge and Quick Sort
